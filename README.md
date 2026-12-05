@@ -123,7 +123,7 @@
 
 **⚡ Recent GitHub activity**
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#143](https://github.com/vamshisaideep9/client1/pull/143) in [vamshisaideep9/client1](https://github.com/vamshisaideep9/client1)
+1. 💪 Opened PR [#144](https://github.com/vamshisaideep9/client1/pull/144) in [vamshisaideep9/client1](https://github.com/vamshisaideep9/client1)
 <!--END_SECTION:activity-->
 
 </td>
