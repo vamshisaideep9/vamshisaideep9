@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "since": 2024,
  "year_contributions": 2524,
  "contributions": 2847,
@@ -17,7 +17,7 @@
  "languages": [
   {
    "name": "Python",
-   "pct": 52.8
+   "pct": 52.7
   },
   {
    "name": "TypeScript",
@@ -25,7 +25,7 @@
   },
   {
    "name": "JavaScript",
-   "pct": 4.4
+   "pct": 4.5
   },
   {
    "name": "Kotlin",
@@ -412,7 +412,8 @@
   6,
   0,
   8,
-  1
+  1,
+  0
  ],
  "calendar_start": "2025-12-07"
 }
