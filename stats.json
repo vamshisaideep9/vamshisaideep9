@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "since": 2024,
- "year_contributions": 2559,
- "contributions": 2882,
+ "year_contributions": 2603,
+ "contributions": 2926,
  "commits": 1377,
- "prs": 1213,
- "prs_merged": 1098,
+ "prs": 1253,
+ "prs_merged": 1138,
  "reviews": 0,
- "issues": 193,
+ "issues": 197,
  "repos": 106,
  "private_repos": 34,
  "stars": 10,
- "streak_current": 2,
+ "streak_current": 3,
  "streak_longest": 35,
  "best_day": 115,
  "languages": [
@@ -21,7 +21,7 @@
   },
   {
    "name": "TypeScript",
-   "pct": 40.1
+   "pct": 39.9
   },
   {
    "name": "JavaScript",
@@ -29,7 +29,7 @@
   },
   {
    "name": "Kotlin",
-   "pct": 2.9
+   "pct": 3.2
   },
   {
    "name": "PLpgSQL",
@@ -45,13 +45,6 @@
   }
  ],
  "calendar": [
-  0,
-  0,
-  0,
-  0,
-  0,
-  0,
-  0,
   0,
   0,
   0,
@@ -415,7 +408,8 @@
   1,
   0,
   14,
-  21
+  28,
+  37
  ],
- "calendar_start": "2025-12-07"
+ "calendar_start": "2025-12-14"
 }
