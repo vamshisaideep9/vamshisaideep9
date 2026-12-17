@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "since": 2024,
  "year_contributions": 2712,
  "contributions": 3035,
@@ -17,7 +17,7 @@
  "languages": [
   {
    "name": "Python",
-   "pct": 51.7
+   "pct": 51.6
   },
   {
    "name": "TypeScript",
@@ -29,7 +29,7 @@
   },
   {
    "name": "Kotlin",
-   "pct": 3.5
+   "pct": 3.6
   },
   {
    "name": "PLpgSQL",
@@ -412,7 +412,8 @@
   39,
   24,
   64,
-  19
+  19,
+  0
  ],
  "calendar_start": "2025-12-14"
 }
