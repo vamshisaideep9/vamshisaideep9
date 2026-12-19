@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "since": 2024,
- "year_contributions": 2438,
- "contributions": 2761,
+ "year_contributions": 2447,
+ "contributions": 2770,
  "commits": 1089,
- "prs": 1341,
- "prs_merged": 1224,
+ "prs": 1350,
+ "prs_merged": 1229,
  "reviews": 0,
  "issues": 232,
  "repos": 105,
@@ -414,7 +414,8 @@
   64,
   19,
   13,
-  1
+  10,
+  0
  ],
  "calendar_start": "2025-12-14"
 }
