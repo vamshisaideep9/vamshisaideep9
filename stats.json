@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "since": 2024,
- "year_contributions": 2623,
- "contributions": 2946,
+ "year_contributions": 2640,
+ "contributions": 2963,
  "commits": 1103,
- "prs": 1482,
- "prs_merged": 1300,
+ "prs": 1498,
+ "prs_merged": 1313,
  "reviews": 0,
- "issues": 261,
+ "issues": 262,
  "repos": 106,
  "private_repos": 35,
  "stars": 11,
- "streak_current": 4,
+ "streak_current": 5,
  "streak_longest": 35,
  "best_day": 115,
  "languages": [
@@ -21,7 +21,7 @@
   },
   {
    "name": "TypeScript",
-   "pct": 40.2
+   "pct": 40.3
   },
   {
    "name": "JavaScript",
@@ -411,7 +411,8 @@
   24,
   21,
   15,
-  2
+  16,
+  3
  ],
  "calendar_start": "2025-12-28"
 }
