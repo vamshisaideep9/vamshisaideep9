@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "since": 2024,
- "year_contributions": 2645,
- "contributions": 2968,
+ "year_contributions": 2649,
+ "contributions": 2972,
  "commits": 1103,
- "prs": 1502,
- "prs_merged": 1321,
+ "prs": 1506,
+ "prs_merged": 1324,
  "reviews": 0,
  "issues": 263,
  "repos": 106,
@@ -17,11 +17,11 @@
  "languages": [
   {
    "name": "Python",
-   "pct": 50.4
+   "pct": 49.8
   },
   {
    "name": "TypeScript",
-   "pct": 40.1
+   "pct": 40.9
   },
   {
    "name": "JavaScript",
@@ -29,7 +29,7 @@
   },
   {
    "name": "Kotlin",
-   "pct": 4.2
+   "pct": 4.1
   },
   {
    "name": "PLpgSQL",
@@ -413,7 +413,8 @@
   15,
   16,
   6,
-  2
+  6,
+  0
  ],
  "calendar_start": "2025-12-28"
 }
